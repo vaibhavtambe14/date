@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Button</title>
+    <style>
+        body{
+            text-align: center;
+            margin-top:100px;
+            font-family:'Courier New', Courier, monospace;
+        }
+        h2{
+            margin-bottom: 30px;
+        }
+        button{
+            padding:12px 25px;
+            font-size:18px;
+            margin:10px;
+            cursor: pointer;
+            border:none;
+            border-radius:8px;
+        }
+
+        #yes{
+            background-color: green;
+            color:white;
+        }
+
+        #no{
+            background-color: red;
+            color:white;
+            position:absolute;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <h2>Do you want to go on Date?</h2>
+    <button id="yes">Yes &#10084</button>
+    <button id="no">No &#128540</button>
+
+    <script>
+        let noBtn = document.getElementById("no");
+        let yesBtn = document.getElementById("yes");
+
+        //No Button Bhaagega
+        noBtn.addEventListener("mouseover", function(){
+            let x = Math.random() * (window.innerWidth - 100);
+            let y = Math.random() * (window.innerHeight - 50);
+            
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        //Yes Button Click
+        yesBtn.addEventListener("click",function(){
+
+            alert("Yay! Chalo Date ye...!");
+        });
+    </script>
+</body>
+</html>
